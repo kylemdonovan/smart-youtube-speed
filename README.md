@@ -24,14 +24,13 @@ https://addons.mozilla.org/en-US/developers/addon/smart-youtube-speed
 
 ---
 
-## ⚙️ Installation / Development
+## Local Firefox development
 
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/youtube-speed-controller.git
-cd youtube-speed-controller
+Clone `https://github.com/kylemdonovan/smart-youtube-speed.git`. Open
+`about:debugging#/runtime/this-firefox` in Firefox, select **Load Temporary
+Add-on**, then choose `ytfirefoxextension/manifest.json`.
 
-# Load as a temporary extension in Chrome or Firefox
-# Chrome: chrome://extensions -> Load unpacked -> Select folder
-# Firefox: about:debugging -> This Firefox -> Load Temporary Add-on -> Select folder
-
+Run `node --test tests/content_script.test.cjs` from the repository root.
+The tests cover settings updates, simulated page mutations, and manifest
+icon paths. Temporary installation and real YouTube playback are browser
+smoke checks.

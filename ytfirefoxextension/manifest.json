@@ -4,11 +4,10 @@
 	"version": "1.0.0",
 	"description": "Automatically controls YouTube playback speeds - maintains normal speed for music content while allowing custom speeds for other videos.",
 	"author": "Kyle Morgan",
-	"homepage_url": "https://github.com/yourusername/smart-youtube-speed",
+	"homepage_url": "https://github.com/kylemdonovan/smart-youtube-speed",
 	
 	"icons": {
-	  "48": "icons/icon-48.png",
-	  "96": "icons/icon-96.png"
+	  "64": "icons/icon.png"
 	},
   
 	"permissions": [
@@ -27,8 +26,7 @@
 	"browser_action": {
 	  "default_popup": "browserAction/index.html",
 	  "default_icon": {
-		"48": "icons/icon-48.png",
-		"96": "icons/icon-96.png"
+		"64": "icons/icon.png"
 	  }
 	}
   }
